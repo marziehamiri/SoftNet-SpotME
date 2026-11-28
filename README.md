@@ -1,7 +1,7 @@
 
 # Facial Expression Spotting improvement in Long Videos
 
-![improvement](https://github.com/marziehamiri/SoftNet-SpotME/blob/main/images/spotting%20improvement%20gpt.PNG)
+![improvement](https://github.com/marziehamiri/SoftNet-SpotME/blob/main/images/Screenshot 2026-11-25 021430.png)
 
 ## Overview
 This project presents a comprehensive framework for temporal spotting of facial emotions in long video sequences. The system covers all major stages of the pipeline, including:
